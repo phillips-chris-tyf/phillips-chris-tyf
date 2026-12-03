@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 90" width="680" height="180" role="img" aria-labelledby="title desc">
+  <title id="title">Mathematical flows</title>
+  <desc id="desc">Nine alternating teal and ochre Bezier curves converge and diverge.</desc>
+  <!-- Cubic Bezier curves: curvature = 66, line spacing = 8 -->
+  <g fill="none" stroke-width="1.5" stroke-linecap="round">
+    <path stroke="#398f91" d="M0 13 C65 13 95 98 170 37.8 S270 13 340 13"/>
+    <path stroke="#b99156" d="M0 21 C65 21 95 90 170 39.6 S270 21 340 21"/>
+    <path stroke="#398f91" d="M0 29 C65 29 95 82 170 41.4 S270 29 340 29"/>
+    <path stroke="#b99156" d="M0 37 C65 37 95 74 170 43.2 S270 37 340 37"/>
+    <path stroke="#398f91" d="M0 45 C65 45 95 66 170 45 S270 45 340 45"/>
+    <path stroke="#b99156" d="M0 53 C65 53 95 58 170 46.8 S270 53 340 53"/>
+    <path stroke="#398f91" d="M0 61 C65 61 95 50 170 48.6 S270 61 340 61"/>
+    <path stroke="#b99156" d="M0 69 C65 69 95 42 170 50.4 S270 69 340 69"/>
+    <path stroke="#398f91" d="M0 77 C65 77 95 34 170 52.2 S270 77 340 77"/>
+  </g>
+</svg>
