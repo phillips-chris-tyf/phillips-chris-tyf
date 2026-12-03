@@ -1,6 +1,12 @@
-# Mathematics for a human world
+<h1 align="center">Mathematics for a human world</h1>
 
-*Exploring how people, data and mathematics can shape one another.*
+<p align="center">
+  <i>Exploring how people, data and mathematics can shape one another.</i>
+</p>
+
+<p align="center">
+  <img src="mathematical-flows.svg" width="90%">
+</p>
 
 Research · Design · Education
 
