@@ -8,19 +8,55 @@
   <img src="mathematical-flows.svg" width="90%">
 </p>
 
-Research · Design · Education
 
-## Human Centric Analytics - HCA
+### Research · Design · Education
 
-Investigating the dialogic space between humans, data and algorithms.
-Applying Operational Research (OR) in creative design driven ways.
 
-## Current explorations
+*Ongoing research*
 
-- Human Centric Analytics
-- Mirror::Architect and AI/Analytics augmentation literacy
-- Business Analytics in Practice
-- Mathematics, modelling and design
+<img align="left" width="104" src="hca-tab.svg" alt="HCA illustration">
+
+### Human Centric Analytics - HCA
+
+Collaborative design for mathematics, AI and data-driven insights.
+
+<br clear="all">
+
+
+*OR Education*
+
+<img align="left" width="104" src="baip-bridge.svg" alt="Business analytics in paractice illustration">
+
+### Business Analytics in Practice
+
+Developing the next generation of business analysts.
+Teaching Resources and practical examples.
+
+<br clear="all">
+
+
+*Emerging research*
+
+<img align="left" width="104" src="mirror-architect-v4.svg" alt="Mirror Architect illustration">
+
+### Mirror or Architect - M::A
+
+Exploring augmentation literacy and the evolving relationship between human and artificial intelligence.
+
+<br clear="all">
+
+
+*Exploring Design for Edible Mathematics*
+
+<img align="left" width="104" src="mathematics-in-the-wild.svg" alt="Mathematics in the wild illustration">
+
+### Mathematics in the Wild
+
+Stories and interactive explorations of mathematics at work in human systems.
+
+<br clear="all">
+
+All are being updated regularly
 
 <!--
 **phillips-chris-tyf/phillips-chris-tyf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
