@@ -20,12 +20,15 @@
 
 Collaborative design for mathematics, AI and data-driven insights.
 
+[Read the paper: Human Centric Analytics – Collaborative Design for Mathematics, AI, and Data-Driven Insights](https://doi.org/10.1093/imaman/dpag018)
+
 <br clear="all">
 
 
 *OR Education*
-
-<img align="left" width="104" src="baip-bridge.svg" alt="Business analytics in practice illustration">
+<a href="https://github.com/phillips-chris-tyf/BAiP">
+  <img align="left" width="100" src="baip-bridge.svg" alt="BAiP bridge">
+</a>
 
 ### [Business Analytics in Practice](https://github.com/phillips-chris-tyf/BAiP)
 
