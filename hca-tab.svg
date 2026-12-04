@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 120" role="img" aria-labelledby="title desc">
+  <title id="title">Human Centric Analytics</title>
+  <desc id="desc">Three overlapping circles representing people, data and models, with a central hub.</desc>
+  <defs>
+    <style>
+      .line { stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <circle cx="48" cy="42" r="30" fill="#369c9b" fill-opacity="0.18" stroke="#369c9b" stroke-width="2.2" class="line"/>
+  <circle cx="92" cy="42" r="30" fill="#c59853" fill-opacity="0.18" stroke="#c59853" stroke-width="2.2" class="line"/>
+  <circle cx="70" cy="78" r="30" fill="#8274c9" fill-opacity="0.18" stroke="#8274c9" stroke-width="2.2" class="line"/>
+
+  <path d="M61 48 L79 48" stroke="#8fb5b8" stroke-width="1.8" stroke-dasharray="3 4" class="line"/>
+  <path d="M57 57 L64 68" stroke="#8fb5b8" stroke-width="1.8" stroke-dasharray="3 4" class="line"/>
+  <path d="M83 57 L76 68" stroke="#8fb5b8" stroke-width="1.8" stroke-dasharray="3 4" class="line"/>
+
+  <circle cx="70" cy="54" r="8" fill="#369c9b" stroke="#2c7e80" stroke-width="1.8" class="line"/>
+  <circle cx="70" cy="54" r="3.2" fill="#ffffff" fill-opacity="0.9"/>
+</svg>

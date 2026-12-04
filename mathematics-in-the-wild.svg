@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-labelledby="title desc">
+  <title id="title">Mathematics in the wild</title>
+  <desc id="desc">Layered flowing curves suggesting mathematical patterns emerging in real-world situations.</desc>
+  <defs>
+    <style>
+      .line { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <path d="M8 26 C30 16, 48 16, 68 26 S108 36, 152 22" stroke="#369c9b" stroke-width="3" stroke-opacity="0.92" class="line"/>
+  <path d="M8 38 C28 28, 52 28, 72 38 S112 50, 152 34" stroke="#369c9b" stroke-width="1.6" stroke-opacity="0.55" class="line"/>
+
+  <path d="M8 56 C28 42, 56 42, 82 56 S122 70, 152 52" stroke="#c59853" stroke-width="3" stroke-opacity="0.9" class="line"/>
+  <path d="M8 68 C28 56, 56 56, 84 68 S124 80, 152 64" stroke="#c59853" stroke-width="1.6" stroke-opacity="0.5" class="line"/>
+
+  <path d="M8 86 C34 70, 64 72, 92 88 S130 102, 152 82" stroke="#8274c9" stroke-width="3" stroke-opacity="0.88" class="line"/>
+  <path d="M8 98 C34 84, 64 86, 94 100 S132 112, 152 92" stroke="#8274c9" stroke-width="1.6" stroke-opacity="0.48" class="line"/>
+
+  <circle cx="52" cy="26" r="2.8" fill="#369c9b"/>
+  <circle cx="86" cy="56" r="2.8" fill="#c59853"/>
+  <circle cx="112" cy="88" r="2.8" fill="#8274c9"/>
+</svg>
