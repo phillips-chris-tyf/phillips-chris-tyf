@@ -25,9 +25,9 @@ Collaborative design for mathematics, AI and data-driven insights.
 
 *OR Education*
 
-<img align="left" width="104" src="baip-bridge.svg" alt="Business analytics in paractice illustration">
+<img align="left" width="104" src="baip-bridge.svg" alt="Business analytics in practice illustration">
 
-### Business Analytics in Practice
+### [Business Analytics in Practice](https://github.com/phillips-chris-tyf/BAiP)
 
 Developing the next generation of business analysts.
 Teaching Resources and practical examples.
@@ -41,7 +41,7 @@ Teaching Resources and practical examples.
 
 ### Mirror or Architect - M::A
 
-Exploring augmentation literacy and the evolving relationship between human and artificial intelligence.
+Exploring augmentation literacy and the evolving relationship between human(s) and artificial intelligence.
 
 <br clear="all">
 
