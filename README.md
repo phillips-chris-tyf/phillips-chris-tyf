@@ -27,7 +27,7 @@ Collaborative design for mathematics, AI and data-driven insights.
 
 *OR Education*
 
-<a href="https://github.com/phillips-chris-tyf/BAiP">
+<a href="[https://github.com/phillips-chris-tyf/BAiP](https://phillips-chris-tyf.github.io/BAiP/)">
   <img align="left" width="100" src="baip-bridge.svg" alt="BAiP bridge">
 </a>
 
